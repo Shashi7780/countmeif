@@ -1,6 +1,9 @@
-import test from 'node:test';import assert from 'node:assert/strict';import fs from 'fs';import path from 'path';import {fileURLToPath,pathToFileURL} from 'url';import {buildSync} from 'esbuild';import {ethers} from 'ethers';import {standInProof} from '../../../contracts/scripts/proof.mjs';
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'fs';import path from 'path';import {fileURLToPath,pathToFileURL} from 'url';import {buildSync} from 'esbuild';import {ethers} from 'ethers';
 const root=path.join(path.dirname(fileURLToPath(import.meta.url)),'../..'),dir=path.join(root,'node_modules/.cache/unit');fs.mkdirSync(dir,{recursive:true});
 buildSync({stdin:{contents:"export * from './lib/rule';export * from './lib/gist';export * from './lib/words';export {proofSigner} from './lib/check'",resolveDir:root,loader:'ts'},bundle:true,format:'esm',platform:'node',outfile:dir+'/lib.mjs',external:['ethers']});
+// Copied here first, so that it uses this folder's packages. The contracts folder may not have any installed.
+buildSync({entryPoints:[path.join(root,'../contracts/scripts/proof.mjs')],bundle:true,format:'esm',platform:'node',outfile:dir+'/proof.mjs',external:['ethers']});
+const {standInProof}=await import(pathToFileURL(dir+'/proof.mjs'));
 const m=await import(pathToFileURL(dir+'/lib.mjs'));
 test('the worked example',()=>{const g=m.largestGroup([3,5,5,5,8,8,8,8,10,255],[3,5,8,10]);assert.equal(g.level,8);assert.equal(g.members.filter(Boolean).length,8);assert.equal(m.largestGroup([3,5,5,5,8,8,8,255,10,255],[3,5,8,10]).level,0)});
 test('the demo rule matches trying every group (20,000 random circles)',()=>{for(let t=0;t<20000;t++){const n=2+Math.floor(Math.random()*7),nums=[...new Set([...Array(3)].map(()=>2+Math.floor(Math.random()*(n-1))).concat(n))].sort((a,b)=>a-b),a=[...Array(n)].map(()=>[...nums,255][Math.floor(Math.random()*(nums.length+1))]);
