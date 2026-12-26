@@ -6,7 +6,7 @@ Everyone wants to move, and nobody wants to go first. With CountMeIf each invite
 
 Built with **Primus zkTLS** and **Primus FHE** on BNB Testnet. Not audited.
 
-**Overview:** [PDF](docs/CountMeIf-overview.pdf)
+**Live site:** [countmeif.vercel.app](https://countmeif.vercel.app) · **Overview:** [PDF](docs/CountMeIf-overview.pdf)
 
 ![A finished test circle: eight people are in, two are not](docs/images/test-formed.png)
 
@@ -18,7 +18,7 @@ Ten maintainers want to move their project, but only if enough others do too.
 - Eight people accept a group of 8 or fewer. So those eight appear, all at once.
 - If one of the "8" answers were "no", only seven would be left. Then nobody appears.
 
-You can try this on the home page without a wallet.
+You can [try this on the site](https://countmeif.vercel.app/#try) without a wallet.
 
 ## How it works
 
@@ -33,10 +33,10 @@ Anyone can check a result in their own browser, without a wallet. More in [ARCHI
 
 | | State |
 |---|---|
-| Two finished **test circles**, 10 and 3 made-up people | Real encryption, counting and opening by Primus. The account proofs are stand-ins signed by our own key. See `/c/test-formed` and `/c/test-not-enough` on the site. They use the ids 1 to 10 as placeholders and say nothing about the GitHub accounts with those numbers |
+| Two finished **test circles**, 10 and 3 made-up people | Real encryption, counting and opening by Primus. The account proofs are stand-ins signed by our own key. [A group formed](https://countmeif.vercel.app/c/test-formed), [not enough](https://countmeif.vercel.app/c/test-not-enough). They use the ids 1 to 10 as placeholders and say nothing about the GitHub accounts with those numbers |
 | Real GitHub proof from Primus | Accepted by an early test contract. **Not yet used on the final contract** |
 | Circle with real people | **Not done yet** |
-| Answering and counting right now | **Stopped.** Primus has not answered our encrypted answers on this test network since 26 December 2026, 20:34 UTC. The site warns people before they pay |
+| Answering and counting right now | **Stopped.** Primus has not answered our encrypted answers on this test network since 26 December 2026, 20:34 UTC (last tried 22:52 UTC). The site warns people if a recent request got no answer |
 
 Every claim has a transaction or a test in [EVIDENCE](docs/EVIDENCE.md).
 

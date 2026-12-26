@@ -1,5 +1,5 @@
 {
- "when": "2026-12-26T22:09:20.884Z",
+ "when": "2026-12-26T23:03:10.372Z",
  "results": [
   {
    "name": "nothing is written to the console, page or worker",
@@ -34,6 +34,7 @@
   "GET http://localhost:4321/create?_rsc=hrZMq_BnNHRNaVLw null",
   "GET http://localhost:4321/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2 null",
   "GET http://localhost:4321/fonts/gabarito-latin-wght-normal.woff2 null",
+  "GET http://localhost:4321/icon.svg?icon.3vo1-x18cgypb.svg null",
   "GET http://localhost:4321/kit/kit.js null",
   "GET http://localhost:4321/kit/worker.js null",
   "GET http://localhost:4321/limits?_rsc=-PnIW7m153LWwfju null",

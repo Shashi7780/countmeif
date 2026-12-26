@@ -1,5 +1,5 @@
 {
- "when": "2026-12-26T22:09:57.283Z",
+ "when": "2026-12-26T23:09:35.530Z",
  "base": "http://localhost:4320",
  "results": [
   {
@@ -7,11 +7,11 @@
    "ok": true
   },
   {
-   "name": "test-not-enough: no real GitHub name is looked up",
+   "name": "test-formed: labelled as a test",
    "ok": true
   },
   {
-   "name": "test-formed: labelled as a test",
+   "name": "test-not-enough: no real GitHub name is looked up",
    "ok": true
   },
   {

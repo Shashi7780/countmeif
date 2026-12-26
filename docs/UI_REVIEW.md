@@ -1,6 +1,6 @@
 # Screen review, 26 December 2026
 
-Last full pass: 26 December 2026, 22:10 UTC, all tests on one build.
+Last full pass: 26 December 2026, 23:03 UTC, all tests on one build. After that one sentence changed, and the answer screens and keyboard tests were run again. A new check looks for stray text such as a lone "0" on every screen.
 
 Checked in Microsoft Edge, with the real app in `web/`. Pictures: `docs/review/<state>-<width>.png` at 320, 390 and 1440px. Test results: `web/tests/results/`. How to run each test: `web/README.md`.
 
@@ -34,6 +34,7 @@ Checked in Microsoft Edge, with the real app in `web/`. Pictures: `docs/review/<
 | Primus, asked once from a plain Node script, not the app | No answer either (request 2340, 21:21:00 UTC, still none at 21:28:09). Every unanswered request, 2335 to 2340, is ours, and we saw none from anyone else, so we cannot say if Primus is down for all |
 | Circles 6 to 14 | Test circles created through the screen. The test checks one is read back word for word |
 | The same circles 1 and 2, shown on the real app as labelled test circles | Every line passes there too, and no GitHub name is looked up (`testcircles.mjs`) |
+| The live site, https://countmeif.vercel.app, 26 December 2026, 22:52 UTC | Both test circles pass every check. Primus's keys load and match, and one number was really encrypted there in 6 s. Bad requests to the server are refused. **Not tried there:** a real account proof, and sending an answer |
 | Public check of circles 1 to 5 in the browser | Every line passes, in 3 to 15 s (`check.mjs`). Changed copies of 1 and 2 fail (`tamper.mjs`) |
 | Account proof made inside the web server | Three real proofs, 6.8 to 9.5 s. One checked: signed by the Primus key our contract trusts |
 

@@ -85,7 +85,7 @@ function Choose({ c, signer, seat, reload }: { c: Circle; signer: Signer; seat: 
   useEffect(() => { if (showForm) answerFee(c.id, signer.address).then(f => setFee(Number(formatEther(f)).toFixed(5)), () => {}); }, [showForm, c.id, signer.address]);
   const [silent, setSilent] = useState<number | null>(null);
   useEffect(() => { const look = () => primusSilentSince().then(setSilent, () => {}); look(); const t = setInterval(look, 30000); return () => clearInterval(t); }, []);
-  const Silent = () => <div role="status" className={silent ? 'careful' : 'none'}>{silent && <p><b>Primus is not answering right now.</b> Requests made since {when(silent).date} have had no answer. If you send now, your answer may get stuck and cost a fee. It is safer to wait.</p>}</div>;
+  const Silent = () => <div role="status" className={silent ? 'careful' : 'none'}>{!!silent && <p><b>Primus is not answering right now.</b> Requests made since {when(silent).date} have had no answer. If you send now, your answer may get stuck and cost a fee. It is safer to wait.</p>}{silent === 0 && <p className="soft">Nobody has used Primus on this network in the last 50 minutes, so we cannot tell if it is answering.</p>}</div>;
   useEffect(() => { if (review || sent) top.current?.focus(); }, [review, sent]);
   const finish = async () => { await deliver(signer, c.id, setNote); setSent(true); setChanging(false); setReview(false); await reload(); };
   const run = async (f: () => Promise<void>) => { setStop(null); setMine(null); try { await f(); } catch (e) { setStop(asStop(e)); } finally { setNote(''); setPending(half()); } };

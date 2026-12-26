@@ -76,7 +76,7 @@ const eventIn = (r: TransactionReceipt, name: string) => r.logs.map(l => { try {
 
 /**
  * Is Primus answering right now? Read from the chain: has anyone's recent request been left without an answer?
- * Returns when the silence began, or null when Primus is answering or nobody has asked lately (so we cannot know).
+ * Returns when the silence began, null when Primus is answering, or 0 when nobody has asked in the last 52 minutes, so we cannot know.
  */
 export async function primusSilentSince(): Promise<number | null> {
   const now = await providers[0].getBlock('latest'); if (!now) return null;
@@ -85,7 +85,7 @@ export async function primusSilentSince(): Promise<number | null> {
   const at = (x: { blockNumber: number }) => x.blockNumber, answered = new Set(l.filter(x => x.topics[0] !== asks).map(x => x.topics[1]));
   const lastAnswer = Math.max(0, ...l.filter(x => x.topics[0] !== asks).map(at));
   const open = l.filter(x => x.topics[0] === asks && !answered.has(x.topics[1]) && at(x) > lastAnswer).map(at);
-  if (!open.length) return null;
+  if (!open.length) return lastAnswer ? null : 0;
   const since = (await providers[0].getBlock(Math.min(...open)))!.timestamp;
   return now.timestamp - since > 60 ? since : null; // it usually takes 2 to 9 seconds
 }

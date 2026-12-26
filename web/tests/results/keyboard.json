@@ -1,20 +1,12 @@
 {
- "when": "2026-12-26T22:07:40.103Z",
+ "when": "2026-12-26T23:09:41.524Z",
  "results": [
   {
-   "name": "demo: the result comes into view on a phone",
-   "ok": true
-  },
-  {
-   "name": "demo: one \"no\" and nothing opens",
+   "name": "first Tab is the skip link",
    "ok": true
   },
   {
    "name": "no motion when the visitor asked for none",
-   "ok": true
-  },
-  {
-   "name": "first Tab is the skip link",
    "ok": true
   },
   {
@@ -34,15 +26,11 @@
    "ok": true
   },
   {
-   "name": "focus moves to the new heading",
-   "ok": true
-  },
-  {
-   "name": "going back keeps the choice",
-   "ok": true
-  },
-  {
    "name": "the real contract: circle 1 loads",
+   "ok": true
+  },
+  {
+   "name": "focus moves to the new heading",
    "ok": true
   },
   {
@@ -58,11 +46,23 @@
    "ok": true
   },
   {
-   "name": "names: only real numbers are looked up",
+   "name": "going back keeps the choice",
+   "ok": true
+  },
+  {
+   "name": "demo: the result comes into view on a phone",
+   "ok": true
+  },
+  {
+   "name": "demo: one \"no\" and nothing opens",
    "ok": true
   },
   {
    "name": "a reload forgets the choice",
+   "ok": true
+  },
+  {
+   "name": "names: only real numbers are looked up",
    "ok": true
   },
   {
