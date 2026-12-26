@@ -1,0 +1,26 @@
+pass first answer: 1 wei too little is refused 0xf4d678b8
+pass first answer: answerFee is exact 0.0005535 BNB
+pass next answer: 1 wei too little is refused 0xf4d678b8
+pass next answer: answerFee is exact 0.0005535 BNB
+pass changed answer: 1 wei too little is refused 0xf4d678b8
+pass changed answer: answerFee is exact 0.0008775 BNB
+pass third answer: 1 wei too little is refused 0xf4d678b8
+pass third answer: answerFee is exact 0.0005535 BNB
+pass fourth answer: 1 wei too little is refused 0xf4d678b8
+pass fourth answer: answerFee is exact 0.0005535 BNB
+pass sender may read their own answer 
+pass another person may not 
+pass nobody but the contract may read a count 
+pass nobody but the contract may read a count 
+pass nobody but the contract may read a count 
+pass a stranger cannot open an answer 0xd0d259760000000000000000000000009965507d1a55bcc2695c58ba16fb37d819b0a4dc
+pass counting before the deadline 0x2eb35430
+pass count: 1 wei too little is refused 0xf4d678b8
+pass Primus treats the level differently from counts and answers level 0xc88f9dfb, count 0x8cdd1a0a, answer 0x8cdd1a0a
+pass real result checker refuses an invented result 0x8d9c3069
+pass real result checker refuses an empty proof 0xfb6ee246
+pass openLevel: 1 wei too little is refused 0xf4d678b8
+pass members are now openable, answers still are not 
+pass group formed with 3 members 
+pass no money kept 
+all as expected

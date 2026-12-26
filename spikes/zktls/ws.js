@@ -1,0 +1,1 @@
+const WS=require('ws');for(const p of ['algorithm-proxy','algorithm','algoproxy']){const w=new WS('wss://'+process.argv[2]+'/'+p);w.on('open',()=>{console.log(p,'open');w.close()}).on('unexpected-response',(q,r)=>console.log(p,'HTTP',r.statusCode)).on('error',e=>console.log(p,'error',e.message))}setTimeout(()=>process.exit(),10000)

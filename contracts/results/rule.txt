@@ -1,0 +1,1 @@
+200000 circles: 67939 formed a group, 132061 did not, 0 differences

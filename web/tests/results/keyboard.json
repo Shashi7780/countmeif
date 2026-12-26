@@ -1,0 +1,73 @@
+{
+ "when": "2026-12-26T22:07:40.103Z",
+ "results": [
+  {
+   "name": "demo: the result comes into view on a phone",
+   "ok": true
+  },
+  {
+   "name": "demo: one \"no\" and nothing opens",
+   "ok": true
+  },
+  {
+   "name": "no motion when the visitor asked for none",
+   "ok": true
+  },
+  {
+   "name": "first Tab is the skip link",
+   "ok": true
+  },
+  {
+   "name": "keyboard: connect",
+   "ok": true
+  },
+  {
+   "name": "focus is visible",
+   "ok": true
+  },
+  {
+   "name": "keyboard: pick with the arrows",
+   "ok": true
+  },
+  {
+   "name": "keyboard: review",
+   "ok": true
+  },
+  {
+   "name": "focus moves to the new heading",
+   "ok": true
+  },
+  {
+   "name": "going back keeps the choice",
+   "ok": true
+  },
+  {
+   "name": "the real contract: circle 1 loads",
+   "ok": true
+  },
+  {
+   "name": "security headers",
+   "ok": true
+  },
+  {
+   "name": "no console errors on the real circle",
+   "ok": true
+  },
+  {
+   "name": "the proof server refuses bad requests",
+   "ok": true
+  },
+  {
+   "name": "names: only real numbers are looked up",
+   "ok": true
+  },
+  {
+   "name": "a reload forgets the choice",
+   "ok": true
+  },
+  {
+   "name": "everyone appears at the same moment",
+   "ok": true
+  }
+ ]
+}

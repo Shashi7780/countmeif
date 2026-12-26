@@ -1,0 +1,3 @@
+// Puts pictures side by side for review. node sheet.mjs <out> <height> <names...>
+import {launch,root} from './lib.mjs';import fs from 'fs';const [,,out,h,...n]=process.argv;const b=await launch(),p=await b.newPage({viewport:{width:1800,height:900}});
+await p.setContent(`<body style="margin:0;background:#888;display:flex;gap:14px;padding:14px;align-items:flex-start;width:max-content">${n.map(x=>`<div style="font:14px sans-serif">${x}<br><img style="height:${h}px;object-fit:cover;object-position:top" src="data:image/png;base64,${fs.readFileSync(`${root}/shots/${x}.png`).toString('base64')}"></div>`).join('')}`);await p.waitForTimeout(200);await (await p.$('body')).screenshot({path:`${root}/shots/_${out}.png`});await b.close();

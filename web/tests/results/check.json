@@ -1,0 +1,45 @@
+{
+ "when": "2026-12-26T22:10:14.278Z",
+ "results": [
+  {
+   "name": "circle 4: never says \"passed\" too early",
+   "ok": true
+  },
+  {
+   "name": "circle 4: all 6 pass",
+   "ok": true
+  },
+  {
+   "name": "circle 5: never says \"passed\" too early",
+   "ok": true
+  },
+  {
+   "name": "circle 5: all 6 pass",
+   "ok": true
+  },
+  {
+   "name": "circle 2: never says \"passed\" too early",
+   "ok": true
+  },
+  {
+   "name": "circle 2: all 6 pass",
+   "ok": true
+  },
+  {
+   "name": "circle 3: never says \"passed\" too early",
+   "ok": true
+  },
+  {
+   "name": "circle 3: all 6 pass",
+   "ok": true
+  },
+  {
+   "name": "circle 1: never says \"passed\" too early",
+   "ok": true
+  },
+  {
+   "name": "circle 1: all 13 pass",
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "when": "2026-12-26T22:07:48.254Z",
+ "states": [
+  "home-demo-not",
+  "circle-open-nobody",
+  "circle-open-me",
+  "circle-counting-names",
+  "circle-could-not-count",
+  "circle-formed-one-missing-one-silent",
+  "circle-not-enough",
+  "circle-missing",
+  "answer-no-wallet",
+  "answer-prove-bad-link",
+  "answer-gist-owner",
+  "answer-proof-running",
+  "answer-choose-missing",
+  "answer-review",
+  "answer-no-money",
+  "answer-in",
+  "create-errors",
+  "create-filled",
+  "check-nobody"
+ ],
+ "pageSizeChecks": 114,
+ "problems": []
+}

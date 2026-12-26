@@ -1,0 +1,26 @@
+{
+ "when": "2026-12-26T22:06:23.413Z",
+ "states": [
+  "home",
+  "limits",
+  "circle-open",
+  "circle-closed",
+  "circle-count-wallet",
+  "circle-formed",
+  "circle-formed-all",
+  "circle-long-text",
+  "circle-unreadable",
+  "answer-wrong-network",
+  "answer-gist-missing",
+  "answer-gist-edited",
+  "answer-proof-down",
+  "answer-primus-silent",
+  "answer-review-no",
+  "answer-wallet-waits",
+  "answer-closed",
+  "create-names-wrong",
+  "create-review"
+ ],
+ "pageSizeChecks": 114,
+ "problems": []
+}

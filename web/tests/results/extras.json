@@ -1,0 +1,37 @@
+{
+ "when": "2026-12-26T22:08:35.474Z",
+ "results": [
+  {
+   "name": "forced colours: the chosen answer has a thicker border",
+   "ok": true
+  },
+  {
+   "name": "a circle is created for real through the screen",
+   "ok": true
+  },
+  {
+   "name": "a double click sends one transaction",
+   "ok": true
+  },
+  {
+   "name": "it reads back exactly as written",
+   "ok": true
+  },
+  {
+   "name": "forced colours: the names and \"In\" are on the page",
+   "ok": true
+  },
+  {
+   "name": "forced colours: the hall uses the system colours, not ours",
+   "ok": true
+  },
+  {
+   "name": "if the wallet loses its reply, the circle is found, not made twice",
+   "ok": true
+  },
+  {
+   "name": "wide text spacing at 320px loses nothing",
+   "ok": true
+  }
+ ]
+}

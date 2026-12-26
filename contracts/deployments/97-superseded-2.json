@@ -1,0 +1,9 @@
+{
+ "chainId": 97,
+ "contract": "Circle",
+ "address": "0x304f1fa6cF9F1Bd929E8B43720F438d71bC213F5",
+ "tx": "0x2f9967d8adfca6dc9d597b117cc96b1466dbcca4cd0614d0cea21c4b32e48498",
+ "block": 150782509,
+ "primusSigner": "0x5Ed3176045F68617B0958a61ac1868875C98C14d",
+ "gas": 2872565
+}

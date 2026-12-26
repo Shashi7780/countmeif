@@ -1,0 +1,168 @@
+{
+ "type": 1,
+ "mode": "works",
+ "allowed": [
+  3,
+  5,
+  8,
+  10
+ ],
+ "steps": [
+  {
+   "name": "deploy",
+   "tx": "0xffce1f02bd20655b3524cbf4bd58413a6bf141512cb015fc71eae006e352a896",
+   "gas": 1357553,
+   "gasCost": "0.0001357553",
+   "ms": 4796
+  },
+  {
+   "name": "input request",
+   "tx": "0xef9321a660dda4142a1f23ba8a07779ff547ce49a741bae8f685e17212979bef",
+   "gas": 1338130,
+   "msEncrypt": 3752,
+   "msWait": 6496
+  },
+  {
+   "name": "answer 0",
+   "tx": "0x021db01372f844f31030555a504b74dda1aeac5f408936d027b00033de9aa2db",
+   "gas": 1081363,
+   "gasCost": "0.0001081363",
+   "ms": 5957
+  },
+  {
+   "name": "input request",
+   "tx": "0x9006856ba5aaed36f46549b4319a323ec62ea2463d4a35e84943f7a183e31f05",
+   "gas": 1337800,
+   "msEncrypt": 2137,
+   "msWait": 6438
+  },
+  {
+   "name": "answer 1",
+   "tx": "0xf89a1c0866211bd2fa47d44e9dd7a581fef92f8c95544ca9b9c94b758d68e333",
+   "gas": 1318731,
+   "gasCost": "0.0001318731",
+   "ms": 5917
+  },
+  {
+   "name": "input request",
+   "tx": "0x5f9d9888432f19b84d51cfae8a89f70fdbc90091f3467890501dcba8d79ec07c",
+   "gas": 1337710,
+   "msEncrypt": 2105,
+   "msWait": 6448
+  },
+  {
+   "name": "answer 2",
+   "tx": "0xb03935955721d90361f827cc4576ce14978da563f95593843a9c85ea7319a196",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5968
+  },
+  {
+   "name": "input request",
+   "tx": "0x97ed3b9e40a6a03161b10af4973e44e56634500dc16eb666d6aea38f8222449d",
+   "gas": 1337620,
+   "msEncrypt": 2136,
+   "msWait": 8300
+  },
+  {
+   "name": "answer 3",
+   "tx": "0x673c10c6baf8f8a8a48a5df772f3ff81fd403f4297e023bb465afa6fc9327160",
+   "gas": 1318743,
+   "gasCost": "0.0001318743",
+   "ms": 5918
+  },
+  {
+   "name": "input request",
+   "tx": "0xb23bb66af93f62c860375442495ddd01732fc6a082a3acc3db95dfdef9dc972c",
+   "gas": 1338160,
+   "msEncrypt": 2155,
+   "msWait": 6520
+  },
+  {
+   "name": "answer 4",
+   "tx": "0xe9e851abbb190ff095483a729ffe038a3d3726e922d13f662691bd08c19a702f",
+   "gas": 1318743,
+   "gasCost": "0.0001318743",
+   "ms": 5587
+  },
+  {
+   "name": "input request",
+   "tx": "0xd60d2b8793f8231111d5385ed85fa919d72c67b20ff9d8acc81725a5ed6f77f9",
+   "gas": 1338250,
+   "msEncrypt": 2063,
+   "msWait": 9796
+  },
+  {
+   "name": "answer 5",
+   "tx": "0xbd61e8b9c57ee466adc1a8c74599626af9d2b2e988d49f011a3b4784bcaff24a",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5846
+  },
+  {
+   "name": "input request",
+   "tx": "0x58a39c2247f6863cb6fa698bbe3b51e286afe725d2638b915e68a2c6e07747e0",
+   "gas": 1338520,
+   "msEncrypt": 2058,
+   "msWait": 6760
+  },
+  {
+   "name": "answer 6",
+   "tx": "0xfec3b65fa3113ad6d0f7ac1792e29c47e44a724d8d0ffdb7bc6922f0f55dbb0f",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 6101
+  },
+  {
+   "name": "input request",
+   "tx": "0x6826b44a1d616cf32702f968b9c0cd325c5324e1a3ddfed8539cbc0546355c55",
+   "gas": 1338130,
+   "msEncrypt": 2126,
+   "msWait": 8967
+  },
+  {
+   "name": "answer 7",
+   "tx": "0x6960ef19b9a5b9e78caea7b3b501c6e4f26725a370f25a6b43ba706fffdb752d",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5958
+  },
+  {
+   "name": "input request",
+   "tx": "0xde0e5e3f29ffdaa5a3b528ddd1d80384b73589539e23fbde487ceacc380ed166",
+   "gas": 1337680,
+   "msEncrypt": 2116,
+   "msWait": 6564
+  },
+  {
+   "name": "answer 8",
+   "tx": "0x415f05f1560cf8950c507dddd6c06e566e7464240d95b1342bf76466f02bf399",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5922
+  },
+  {
+   "name": "input request",
+   "tx": "0x3e6091e7937067aa7dd4658811558250309c37c00353e1e28a15534a7c289545",
+   "gas": 1337380,
+   "msEncrypt": 2055,
+   "msWait": 6476
+  },
+  {
+   "name": "answer 9",
+   "tx": "0x7bb9992d71e80fd5905ae2c630381ae39c6732d9f2516c1df94ad4709e99f743",
+   "gas": 1318743,
+   "gasCost": "0.0001318743",
+   "ms": 5637
+  },
+  {
+   "name": "another wallet reusing a person's encrypted answer",
+   "refused": "0x1f2a2005"
+  }
+ ],
+ "contract": "0xd8F6b088Be8EFFc9A10588a27D9A7f9Ea678D8E3",
+ "lastFee": "0.000738",
+ "expected": 8,
+ "error": "transaction execution reverted",
+ "spent": "0.009791265"
+}

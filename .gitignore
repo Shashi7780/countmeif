@@ -1,0 +1,30 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+out/
+cache/
+broadcast/
+coverage/
+*.log
+docs/BUILD_PROMPT.md
+artifacts/
+web/public/kit/
+web/public/native/
+web/next-env.d.ts
+*.tsbuildinfo
+design/shots/
+web/shots/
+.next-test/
+# Private notes and copied guides
+CLAUDE.md
+.claude/
+docs/UX.md
+docs/UI.md
+docs/DISCORD_POST.md
+.cache/
+spikes/oneask.txt
+# Proofs about other people's public gists
+spikes/zktls/results/core-someone-else.json
+spikes/zktls/results/account-real-fork.json

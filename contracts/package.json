@@ -1,0 +1,1 @@
+{"name":"countmeif-contracts","private":true,"type":"module","license":"MIT","scripts":{"test":"hardhat test solidity","coverage":"hardhat test solidity --coverage"},"dependencies":{"dotenv":"18.0.10","ethers":"6.18.0"},"devDependencies":{"hardhat":"3.25.0"}}

@@ -1,0 +1,53 @@
+{
+ "when": "2026-12-26T22:09:20.884Z",
+ "results": [
+  {
+   "name": "nothing is written to the console, page or worker",
+   "ok": true
+  },
+  {
+   "name": "the page asks the network for exactly the same things, whatever is chosen",
+   "ok": true
+  },
+  {
+   "name": "storage, cookies, address and title are the same, whatever is chosen",
+   "ok": true
+  },
+  {
+   "name": "the encrypted answer has the same size and form, whatever is chosen",
+   "ok": true
+  },
+  {
+   "name": "the encrypted answers differ from each other",
+   "ok": true
+  }
+ ],
+ "requests": [
+  "GET http://localhost:4321/?_rsc=hrZMq_BnNHRNaVLw null",
+  "GET http://localhost:4321/?_rsc=lmE20L-P1IzAxZKg null",
+  "GET http://localhost:4321/api/key null",
+  "GET http://localhost:4321/api/names?ids=1 null",
+  "GET http://localhost:4321/c/1/answer null",
+  "GET http://localhost:4321/c/1?_rsc=hrZMq_BnNHRNaVLw null",
+  "GET http://localhost:4321/c/1?_rsc=jQ2r_Y5jz5FQ1mXb null",
+  "GET http://localhost:4321/create?_rsc=0EKtNS4kZW1BER0U null",
+  "GET http://localhost:4321/create?_rsc=hrZMq_BnNHRNaVLw null",
+  "GET http://localhost:4321/fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2 null",
+  "GET http://localhost:4321/fonts/gabarito-latin-wght-normal.woff2 null",
+  "GET http://localhost:4321/kit/kit.js null",
+  "GET http://localhost:4321/kit/worker.js null",
+  "GET http://localhost:4321/limits?_rsc=-PnIW7m153LWwfju null",
+  "GET http://localhost:4321/limits?_rsc=hrZMq_BnNHRNaVLw null",
+  "GET http://localhost:4321/native/fhe-api.js null",
+  "GET http://localhost:4321/native/fhe-api.wasm null",
+  "GET https://kms-ciphertext.s3.us-east-1.amazonaws.com/alpha-trion/keys/7517e3494e3110299f4fd4b0b44e0d2a107e6b854ae00d574f10d91526c4e0f0 null",
+  "GET https://kms-ciphertext.s3.us-east-1.amazonaws.com/alpha-trion/keys/c8d8314d3efa929ca2c0742d1440bebf6ccb4ec214a8479da27ef81a2f8df94f null",
+  "POST https://bsc-testnet-rpc.publicnode.com/ eth_call [{\"to\":\"0xb717921f425fe4816b5ea5acbe970dd665e23511\",\"data\":\"<0x53dd28d8 138>\"},\"latest\"]",
+  "POST https://bsc-testnet-rpc.publicnode.com/ eth_call [{\"to\":\"0xb717921f425fe4816b5ea5acbe970dd665e23511\",\"data\":\"<0x64ccecde 74>\"},\"latest\"]",
+  "POST https://bsc-testnet-rpc.publicnode.com/ eth_estimateGas [{\"value\":\"0x0\",\"from\":\"0xdda62b17d766834630c6620c7b5ab0dd7c4f1afc\",\"to\":\"0x26123d7a7406c3a1d54c15c8a129f2bdb55c4dec\",\"data\":\"<0xbe366b3f 66442>\"}]",
+  "POST https://bsc-testnet-rpc.publicnode.com/ eth_gasPrice []",
+  "POST https://bsc-testnet-rpc.publicnode.com/ eth_getBalance [\"0xdda62b17d766834630c6620c7b5ab0dd7c4f1afc\",\"latest\"]",
+  "POST https://bsc-testnet-rpc.publicnode.com/ eth_getLogs [{\"address\":\"0x26123d7a7406c3a1d54c15c8a129f2bdb55c4dec\",\"topics\":[[\"0x4ae54f6a6e900d806ffa5bb46ed91459523d2f6ac9b5d62404feab887686d005\",\"0xda925b679ba30a39d61fecb86bb0fbc21bd2cc8a24fade06c90512e9fe0336b0\",\"0xe465e141fa8abd95ab7e0855543307f8506ab0170ef664420fb71ab7de0183de\"]],\"fromBlock\":\"0x8fce50c\",\"toBlock\":\"0x8fd0000\"}]",
+  "POST https://bsc-testnet-rpc.publicnode.com/ eth_maxPriorityFeePerGas []"
+ ]
+}

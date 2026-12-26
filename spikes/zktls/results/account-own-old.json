@@ -1,0 +1,49 @@
+{
+ "recipient": "0x615cdAcA2C2Cd2BFfBb23cbd8DEbca975D8822cE",
+ "request": {
+  "url": "https://api.github.com/gists/f709f3f32bfabccb17278f28734643dd",
+  "header": "",
+  "method": "GET",
+  "body": ""
+ },
+ "reponseResolve": [
+  {
+   "keyName": "account",
+   "parseType": "",
+   "parsePath": "$.owner.id"
+  },
+  {
+   "keyName": "author",
+   "parseType": "",
+   "parsePath": "$.history[0].user.id"
+  },
+  {
+   "keyName": "committed",
+   "parseType": "",
+   "parsePath": "$.history[0].committed_at"
+  },
+  {
+   "keyName": "created",
+   "parseType": "",
+   "parsePath": "$.created_at"
+  },
+  {
+   "keyName": "text",
+   "parseType": "",
+   "parsePath": "$.description"
+  }
+ ],
+ "data": "{\"account\":\"99480590\",\"author\":\"99480590\",\"committed\":\"2026-12-26T18:37:49Z\",\"created\":\"2026-12-26T18:37:49Z\",\"text\":\"countmeif:97:0x944be903653cb6510dbc6ad0b04a2a5496621f4e:2:0x615cdaca2c2cd2bffbb23cbd8debca975d8822ce\"}",
+ "attConditions": "[{\"op\":\"REVEAL_STRING\",\"field\":\"$.owner.id\",\"reveal_id\":\"account\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.history[0].user.id\",\"reveal_id\":\"author\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.history[0].committed_at\",\"reveal_id\":\"committed\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.created_at\",\"reveal_id\":\"created\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.description\",\"reveal_id\":\"text\"}]",
+ "timestamp": 1798312645403,
+ "additionParams": "{\"algorithmType\":\"proxytls\"}",
+ "attestors": [
+  {
+   "attestorAddr": "0x5ed3176045f68617b0958a61ac1868875c98c14d",
+   "url": "https://primuslabs.xyz"
+  }
+ ],
+ "signatures": [
+  "0xcea91ddd7e722a7cf49eb1a34e118fc25f3d684d68d8aabc7b8e09c47a8691100cea67d31939d8edb155127a676ed44fc628944b53551bb670a75c85177461901b"
+ ]
+}

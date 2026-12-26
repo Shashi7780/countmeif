@@ -1,0 +1,1 @@
+import {keys,rpcs,ethers} from './lib.mjs';const k=keys();let s=0n;for(const [n,a] of [['main',k.main.address],...[0,1,2,3,4,5,6,7,8,9].map(i=>['seat'+i,k.seat(i).address])]){const b=await rpcs[1].getBalance(a);s+=b;console.log(n,ethers.formatEther(b))}console.log('total',ethers.formatEther(s));process.exit(0)

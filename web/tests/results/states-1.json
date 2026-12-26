@@ -1,0 +1,26 @@
+{
+ "when": "2026-12-26T22:06:23.415Z",
+ "states": [
+  "home-demo-in",
+  "lost-page",
+  "circle-open-30",
+  "circle-counting",
+  "circle-count-no-money",
+  "circle-formed-one-missing",
+  "circle-formed-30",
+  "circle-loading",
+  "circle-old-copy",
+  "answer-prove",
+  "answer-gist-text",
+  "answer-gist-fork",
+  "answer-choose",
+  "answer-key-fails",
+  "answer-rejected",
+  "answer-half-sent",
+  "create-empty",
+  "create-github-down",
+  "check-could-not"
+ ],
+ "pageSizeChecks": 114,
+ "problems": []
+}

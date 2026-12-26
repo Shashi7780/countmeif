@@ -1,0 +1,5 @@
+// Read-only: is every transaction in GATE1.md successful, and which contract does it call?
+import {provider} from './lib.mjs';import fs from 'fs';
+const names={'0xd8f6b088be8effc9a10588a27d9a7f9ea678d8e3':'run 1 contract','0x36d3dd5800af1f2bd3f8326cfb453a40d5b122b0':'no-run contract','0xe9a610fdb21c5aabd38e2e3e74e015f860e28b94':'30-run contract','0x944be903653cb6510dbc6ad0b04a2a5496621f4e':'account contract','0x979a0ccee4546dcdd0234db28cff1a06de2eb4d7':'Primus decryption'};
+const g=fs.readFileSync('../../docs/GATE1.md','utf8');const hs=[...new Set([...g.matchAll(/tx\/(0x[0-9a-f]{64})/g)].map(m=>m[1])),'0xb16a92b65042952771f3cb60c72adc7f8f395e1f20f528141bc37c00dc6eb4b5'];
+await Promise.all(hs.map(async h=>{const [r,t]=await Promise.all([provider.getTransactionReceipt(h),provider.getTransaction(h)]);if(!r||!t){console.log(h,'NOT FOUND');return}const b=await provider.getBlock(r.blockNumber);console.log(h.slice(0,12),'status',r.status,'to',names[r.to?.toLowerCase()]||r.to,t.data.slice(0,10),'gas',r.gasUsed+'',new Date(b.timestamp*1e3).toISOString())}));process.exit(0);

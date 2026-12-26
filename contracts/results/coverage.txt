@@ -1,0 +1,8 @@
+  76 passing
+║                        Coverage Report                         ║
+║ File Coverage                                                  ║
+║ File Path             │ Line % │ Statement % │ Uncovered Lines ║
+║ src\AccountProofs.sol │ 100.00 │ 100.00      │ -               ║
+║ src\HiddenNumbers.sol │ 100.00 │ 100.00      │ -               ║
+║ src\Circle.sol        │ 100.00 │ 100.00      │ -               ║
+║ Total                 │ 100.00 │ 100.00      │                 ║

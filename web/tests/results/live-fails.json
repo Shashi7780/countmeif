@@ -1,0 +1,40 @@
+{
+ "when": "2026-12-26T20:42:18.694Z",
+ "contract": "0xb717921F425FE4816B5ea5aCBE970dd665E23511",
+ "note": "Test copy: account proofs signed by our own key. Encryption, counting and opening are real.",
+ "seconds": {
+  "prove 0": "6.5",
+  "prove 1": "7.1",
+  "prove 2": "7.1"
+ },
+ "results": [
+  {
+   "name": "nothing is chosen in advance",
+   "ok": true
+  },
+  {
+   "name": "missing choice is explained",
+   "ok": true
+  },
+  {
+   "name": "rejecting in the wallet says nothing was sent",
+   "ok": true
+  },
+  {
+   "name": "after a reload it says the answer is not in yet",
+   "ok": true
+  },
+  {
+   "name": "a lost wallet reply is called unknown",
+   "ok": true
+  },
+  {
+   "name": "ran to the end",
+   "ok": false
+  },
+  {
+   "name": "no page errors or console text",
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "when": "2026-12-26T22:09:57.283Z",
+ "base": "http://localhost:4320",
+ "results": [
+  {
+   "name": "test-not-enough: labelled as a test",
+   "ok": true
+  },
+  {
+   "name": "test-not-enough: no real GitHub name is looked up",
+   "ok": true
+  },
+  {
+   "name": "test-formed: labelled as a test",
+   "ok": true
+  },
+  {
+   "name": "test-formed: no real GitHub name is looked up",
+   "ok": true
+  },
+  {
+   "name": "test-not-enough: all 6 checks pass",
+   "ok": true
+  },
+  {
+   "name": "test-not-enough: stand-in proofs are named as such",
+   "ok": true
+  },
+  {
+   "name": "test-formed: all 13 checks pass",
+   "ok": true
+  },
+  {
+   "name": "test-formed: stand-in proofs are named as such",
+   "ok": true
+  },
+  {
+   "name": "any other test name is no circle",
+   "ok": true
+  }
+ ]
+}

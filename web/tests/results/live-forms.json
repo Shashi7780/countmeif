@@ -1,0 +1,62 @@
+{
+ "when": "2026-12-26T20:25:16.781Z",
+ "contract": "0xb717921F425FE4816B5ea5aCBE970dd665E23511",
+ "note": "Test copy: account proofs signed by our own key. Encryption, counting and opening are real.",
+ "seconds": {
+  "prove 0": "3.5",
+  "prove 2": "3.5",
+  "prove 1": "4.1",
+  "finish after reload": "3.9",
+  "answer 0": "11.6",
+  "answer 2": "41.8",
+  "change 0": "9.7",
+  "change back 0": "10.2",
+  "open own 0": "6.0"
+ },
+ "results": [
+  {
+   "name": "nothing is chosen in advance",
+   "ok": true
+  },
+  {
+   "name": "missing choice is explained",
+   "ok": true
+  },
+  {
+   "name": "after a reload it says the answer is not in yet",
+   "ok": true
+  },
+  {
+   "name": "rejecting in the wallet says nothing was sent",
+   "ok": true
+  },
+  {
+   "name": "person 1: nothing kept but a wallet name and the public key",
+   "ok": true
+  },
+  {
+   "name": "person 2: nothing kept but a wallet name and the public key",
+   "ok": true
+  },
+  {
+   "name": "own answer opens to the right number",
+   "ok": true
+  },
+  {
+   "name": "person 0: nothing kept but a wallet name and the public key",
+   "ok": true
+  },
+  {
+   "name": "open circle shows only how many answered",
+   "ok": true
+  },
+  {
+   "name": "ran to the end",
+   "ok": false
+  },
+  {
+   "name": "no page errors or console text",
+   "ok": false
+  }
+ ]
+}

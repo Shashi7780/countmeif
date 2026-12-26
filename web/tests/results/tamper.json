@@ -1,0 +1,33 @@
+{
+ "when": "2026-12-26T22:09:54.391Z",
+ "results": [
+  {
+   "name": "true circle with a group: all pass",
+   "ok": true
+  },
+  {
+   "name": "true circle without a group: all pass",
+   "ok": true
+  },
+  {
+   "name": "its 10 and 3 account proofs pass",
+   "ok": true
+  },
+  {
+   "name": "a member hidden from the page: fails",
+   "ok": true
+  },
+  {
+   "name": "a name added to the group: fails",
+   "ok": true
+  },
+  {
+   "name": "a different level: fails",
+   "ok": true
+  },
+  {
+   "name": "two wallets swapped: exactly those two fail",
+   "ok": true
+  }
+ ]
+}

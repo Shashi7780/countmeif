@@ -1,0 +1,1 @@
+{"name":"spike-fhe","private":true,"type":"module","dependencies":{"@primuslabs/fhetransform-sdk":"0.4.7","dotenv":"18.0.10","ethers":"6.18.0","solc":"0.8.36"},"devDependencies":{"hardhat":"3.25.0"}}

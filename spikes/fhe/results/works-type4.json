@@ -1,0 +1,239 @@
+{
+ "type": 4,
+ "mode": "works",
+ "allowed": [
+  3,
+  5,
+  8,
+  10
+ ],
+ "steps": [
+  {
+   "name": "deploy",
+   "tx": "0xf62f3969ead7eb2e5a89af5825f0d5cde82e46249cd8e507834fb440ee5f678d",
+   "gas": 1357553,
+   "gasCost": "0.0001357553",
+   "ms": 4805
+  },
+  {
+   "name": "input request",
+   "tx": "0x06b3269ca18ebdc1484ccfca0d7169805445ccab3d82ddae7bb0dc6909ab0515",
+   "gas": 1337800,
+   "msEncrypt": 4766,
+   "msWait": 8334
+  },
+  {
+   "name": "answer 0",
+   "tx": "0x8bd198c6e081d94d49a6f287ece25cd67c44b8a67d2e58f41a0179fd3453b444",
+   "gas": 1081363,
+   "gasCost": "0.0001081363",
+   "ms": 6066
+  },
+  {
+   "name": "input request",
+   "tx": "0x9cff4b713d9351faf1773de2bd431f1d2453800b65a1d2adb32221799d8cbb56",
+   "gas": 1337920,
+   "msEncrypt": 2313,
+   "msWait": 6281
+  },
+  {
+   "name": "answer 1",
+   "tx": "0xe374b50f249533765fc18f3257061ee51afb561a4b38394060a3be6910facc5a",
+   "gas": 1318743,
+   "gasCost": "0.0001318743",
+   "ms": 5879
+  },
+  {
+   "name": "input request",
+   "tx": "0x2c88f7f8d26dad23ec030818b8e943d6e3c24a0e3f71a26543633a7220b30819",
+   "gas": 1337710,
+   "msEncrypt": 2398,
+   "msWait": 6545
+  },
+  {
+   "name": "answer 2",
+   "tx": "0x8a8c59a7489d96dab20591b7fe5a0e545d3b8147d66b7b1c08720d68e4bd3093",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5988
+  },
+  {
+   "name": "input request",
+   "tx": "0x009ce65246c10dd20cc4ab654853530b9e9fb03b4e7d70a511ee7665b0da70fb",
+   "gas": 1338400,
+   "msEncrypt": 2333,
+   "msWait": 10042
+  },
+  {
+   "name": "answer 3",
+   "tx": "0x0d5c895fbd6a7617c332954e8fc0caf357d130832ea5da8b9002d766be585a5f",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 6022
+  },
+  {
+   "name": "input request",
+   "tx": "0xefd3769fe6240db4bbfa5f62b560f2f90100e39f9c12f29b008785808faa8cc0",
+   "gas": 1337800,
+   "msEncrypt": 2662,
+   "msWait": 6441
+  },
+  {
+   "name": "answer 4",
+   "tx": "0x0b95c4b963405f52f7729515fd1d13116b785a07fe7efd417e5a4f299ba2e69f",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5613
+  },
+  {
+   "name": "input request",
+   "tx": "0x34fa20ef48ceb075aca16f2abe74fb62feb0fe0803844ef55e22ac9db8da0858",
+   "gas": 1337920,
+   "msEncrypt": 2827,
+   "msWait": 6736
+  },
+  {
+   "name": "answer 5",
+   "tx": "0x3ae7abd7cf348e032305c787a1c89ac4517f8abd5487d5b29f5de36ce0359f57",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5952
+  },
+  {
+   "name": "input request",
+   "tx": "0xe710479b7ad86760190d213a3495959689b16c7a8a2d5dd26047e7c309e14f1e",
+   "gas": 1338340,
+   "msEncrypt": 2962,
+   "msWait": 6482
+  },
+  {
+   "name": "answer 6",
+   "tx": "0xfc23e71e91b25938288a21d4878b97e79dae143205af66db4092337b3759bac6",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5930
+  },
+  {
+   "name": "input request",
+   "tx": "0xe0663e8dcddea3069f77b8fa4fc36c663cfaa05dfe8cfefcb773b8978f1400ef",
+   "gas": 1337740,
+   "msEncrypt": 2852,
+   "msWait": 6943
+  },
+  {
+   "name": "answer 7",
+   "tx": "0xf419d600b73fdd92552ad5fcc5830f81ef165c036ae169c60b55f6c1b7d92fdc",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5966
+  },
+  {
+   "name": "input request",
+   "tx": "0x62cbf1d3d3074d5835eb1c2ea8e0e8b7611e8dec57f09bded819805b4052b43d",
+   "gas": 1338520,
+   "msEncrypt": 2598,
+   "msWait": 6788
+  },
+  {
+   "name": "answer 8",
+   "tx": "0x6c5dfb1bde6b89082cbc9624462ec221d15d6e3dadf5bf91bc62fde173c4bbac",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5945
+  },
+  {
+   "name": "input request",
+   "tx": "0xe5fb0e2bbb6b3837e881b3103297fe4de0b48bf4823f9f974b031edad2e06299",
+   "gas": 1337350,
+   "msEncrypt": 2474,
+   "msWait": 6682
+  },
+  {
+   "name": "answer 9",
+   "tx": "0xff53f9985136f4ebf04a02087076ee514e7f1d978d1e5615c6db8220e39b63a8",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5959
+  },
+  {
+   "name": "close: find level",
+   "tx": "0x61b7f6840d06b17b106e67dc59aa0aab25d283dd48d06cf9727cd30980efa622",
+   "gas": 720530,
+   "gasCost": "0.000072053",
+   "ms": 5950
+  },
+  {
+   "name": "forged level",
+   "refused": "0x6475522d0000000000000000000000003f284db6603bb3ab0be16b75c2e05b9a83afdc56"
+  },
+  {
+   "name": "only one signature",
+   "refused": "0xf1e86aa600000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000002"
+  },
+  {
+   "name": "open level on chain",
+   "tx": "0x7b7fccf35dc61e3dc23c52f9955e62a04d9e6ce06cff59ebfd5384aadbd48d01",
+   "gas": 1606467,
+   "gasCost": "0.0001606467",
+   "ms": 5598
+  },
+  {
+   "name": "forged member list",
+   "refused": "0x6475522d000000000000000000000000bb6d98b701ab347e78e11faca3b60da22bafea60"
+  },
+  {
+   "name": "open members on chain",
+   "tx": "0x9f7aa017b7df150a2f265674df3ffa35d60273b09cede66e28a3c8f70f458c9b",
+   "gas": 219637,
+   "gasCost": "0.0000219637",
+   "ms": 5624
+  }
+ ],
+ "contract": "0xE16C21b7378Ad7aE2aBe6e2231e905f3B8FA9562",
+ "lastFee": "0.000738",
+ "expected": 8,
+ "levelHandle": "0xdf56acb09d04093004dbd87209fdcc0193332b170000000008fc6f21080f0421",
+ "levelOpen": {
+  "result": "0x0000000000000000000000000000000000000000000000000000000000000008",
+  "proof": "0x02ee0cef4440247766497243b00b4cc11109680defec73f2a6cb8e858bfc80ec65235a56f1bdfc549f0687739b2f375de5ac0cf3a7d767eac565e1ca7beedd954c1cddef9faa959b22cc6e5fb8f04a878b22c058984132a7430380eab91b01ab1c3e1394b5068b7b665170f42fa8bbd205ba3cf66dff2b78e3d385525573438281191b00",
+  "sigs": [
+   "0xee0cef4440247766497243b00b4cc11109680defec73f2a6cb8e858bfc80ec65235a56f1bdfc549f0687739b2f375de5ac0cf3a7d767eac565e1ca7beedd954c1c",
+   "0xddef9faa959b22cc6e5fb8f04a878b22c058984132a7430380eab91b01ab1c3e1394b5068b7b665170f42fa8bbd205ba3cf66dff2b78e3d385525573438281191b"
+  ],
+  "extra": "0x00",
+  "tx": "0x1c9271573ea10243dc1df7b03e6d06af7f9eeb01cfa646b4a0fef2b071df2315",
+  "gas": 124049,
+  "tReady": 3616,
+  "tTotal": 9762
+ },
+ "level": 8,
+ "membersOpen": {
+  "result": "0x0000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "proof": "0x02aaabd8967c2a91af1a94c3afd073104cccda07c6d8ae0c3d1dc62f02bf0664a86e97b66e844f8dcfd88d7fa3f5905e9fcdc06a0cedfbdd1eb76f14791e6138651bf9ede1963b5e176593621ae0dbaa5d76102a2d10599e0a43158d3564e6de62a017e99569d10466f319b545e428f3fb4260f4eb0eb208cd8c39e8468b9f5ccf671b00",
+  "sigs": [
+   "0xaaabd8967c2a91af1a94c3afd073104cccda07c6d8ae0c3d1dc62f02bf0664a86e97b66e844f8dcfd88d7fa3f5905e9fcdc06a0cedfbdd1eb76f14791e6138651b",
+   "0xf9ede1963b5e176593621ae0dbaa5d76102a2d10599e0a43158d3564e6de62a017e99569d10466f319b545e428f3fb4260f4eb0eb208cd8c39e8468b9f5ccf671b"
+  ],
+  "extra": "0x00",
+  "tx": "0xf5a678ae8ca5bf6ed0c732fe57df29c3749e0a74b75a57e714b6416589eb21c1",
+  "gas": 498574,
+  "tReady": 187,
+  "tTotal": 6328
+ },
+ "members": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  false
+ ],
+ "membersOk": true,
+ "pass": true,
+ "phase": 3,
+ "spent": "0.0111856456"
+}

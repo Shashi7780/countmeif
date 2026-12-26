@@ -1,0 +1,2 @@
+// Brings leftover test money from the test seats back to the main test wallet.
+import {keys,rpcs,push,mined} from './lib.mjs';const k=keys(),fee=2100000000000n;for(const i of process.argv.slice(2).map(Number)){const w=k.seat(i),b=await rpcs[1].getBalance(w.address);if(b>fee*2n)await mined(await push(w,{to:k.main.address,value:b-fee,gas:21000})).catch(e=>console.log(i,e.message.slice(0,80)))}process.exit(0)

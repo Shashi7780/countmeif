@@ -1,0 +1,34 @@
+{
+ "recipient": "0x615cdAcA2C2Cd2BFfBb23cbd8DEbca975D8822cE",
+ "request": {
+  "url": "https://api.github.com/gists/f709f3f32bfabccb17278f28734643dd",
+  "header": "",
+  "method": "GET",
+  "body": ""
+ },
+ "reponseResolve": [
+  {
+   "keyName": "ownerId",
+   "parseType": "",
+   "parsePath": "$.owner.id"
+  },
+  {
+   "keyName": "description",
+   "parseType": "",
+   "parsePath": "$.description"
+  }
+ ],
+ "data": "{\"description\":\"countmeif:97:0x944be903653cb6510dbc6ad0b04a2a5496621f4e:2:0x615cdaca2c2cd2bffbb23cbd8debca975d8822ce\",\"ownerId\":\"99480590\"}",
+ "attConditions": "[{\"op\":\"REVEAL_STRING\",\"field\":\"$.owner.id\",\"reveal_id\":\"ownerId\"},{\"op\":\"REVEAL_STRING\",\"field\":\"$.description\",\"reveal_id\":\"description\"}]",
+ "timestamp": 1798310345371,
+ "additionParams": "{\"algorithmType\":\"proxytls\"}",
+ "attestors": [
+  {
+   "attestorAddr": "0x5ed3176045f68617b0958a61ac1868875c98c14d",
+   "url": "https://primuslabs.xyz"
+  }
+ ],
+ "signatures": [
+  "0x7befa01729e815c77acd9670c8aa753c8a3ac168a595357873df912e1963756f3344f4303286026c85141857a195f02ea0d343168ecb15dac4502b98e0c031631c"
+ ]
+}

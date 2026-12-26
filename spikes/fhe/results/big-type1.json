@@ -1,0 +1,539 @@
+{
+ "type": 1,
+ "mode": "big",
+ "allowed": [
+  3,
+  5,
+  8,
+  30
+ ],
+ "steps": [
+  {
+   "name": "deploy",
+   "tx": "0x65e361328174f8a9a7030ed1fa6f8e28f2bb562761b4004d2417efb94d67ad72",
+   "gas": 1357553,
+   "gasCost": "0.0001357553",
+   "ms": 4746
+  },
+  {
+   "name": "input request",
+   "tx": "0xb6b46acaabcf82bddf858014454dc6e9486b3c8d878ba9aa217e01cc15b0ce01",
+   "gas": 1337950,
+   "msEncrypt": 3634,
+   "msWait": 6452
+  },
+  {
+   "name": "answer 0",
+   "tx": "0xa782a9bd6d9cae0f55e562432111f1be96f267e53f6cdea5d78d5a8fd68038aa",
+   "gas": 1081339,
+   "gasCost": "0.0001081339",
+   "ms": 5948
+  },
+  {
+   "name": "input request",
+   "tx": "0x6573ea610a772dc7c1111bbfa028d9b50d557993265d2a612c7d965d69269a89",
+   "gas": 1337710,
+   "msEncrypt": 2186,
+   "msWait": 6719
+  },
+  {
+   "name": "answer 1",
+   "tx": "0x7f4bc0b12b6d3cf92235a3c759aa0ec9ff9f44356c83e4a82db1a39465f06635",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5873
+  },
+  {
+   "name": "input request",
+   "tx": "0x0fa34c8e2113ad4be9070b5a2530a478a634c43779989dff4160adf4b996268d",
+   "gas": 1337830,
+   "msEncrypt": 1235,
+   "msWait": 6120
+  },
+  {
+   "name": "answer 2",
+   "tx": "0xa84d1244e842eb5e271a2593ea05d1f7c19fc39cf0e293cb96058845723a0522",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5831
+  },
+  {
+   "name": "input request",
+   "tx": "0xcdd5e6c85b26a57ca83d627b0560df8403d66ef124c4be94f7b676ae09e0b8eb",
+   "gas": 1337920,
+   "msEncrypt": 1350,
+   "msWait": 6344
+  },
+  {
+   "name": "answer 3",
+   "tx": "0x12aeae79d9d024a34ee489cc5bd7df0ec19f00c487d0cbfc657ca6feffb78701",
+   "gas": 1318743,
+   "gasCost": "0.0001318743",
+   "ms": 5828
+  },
+  {
+   "name": "input request",
+   "tx": "0x6e81021877900564dc9927449d3787fa6d029c857516bf080bff20e02fb88e73",
+   "gas": 1338250,
+   "msEncrypt": 1286,
+   "msWait": 6983
+  },
+  {
+   "name": "answer 4",
+   "tx": "0x1b4f3ee65994b6262256642f56cf5b8d6649a51a30ad551af01634f572a6e3c0",
+   "gas": 1318743,
+   "gasCost": "0.0001318743",
+   "ms": 5921
+  },
+  {
+   "name": "input request",
+   "tx": "0x43c92fecaccb945aab50668147809904c7c9678bc3ce01700e1b3e96bfb6d2ff",
+   "gas": 1338070,
+   "msEncrypt": 1390,
+   "msWait": 6867
+  },
+  {
+   "name": "answer 5",
+   "tx": "0x400b3db1b464763ee195dc664b22da9d4383230a33d66e2c39748855bb2ed00a",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5976
+  },
+  {
+   "name": "input request",
+   "tx": "0x7496209cbf8cce0693f9600dc381d63ecf3ec864f2f026ba01e584fb9c521ab1",
+   "gas": 1338220,
+   "msEncrypt": 2058,
+   "msWait": 6476
+  },
+  {
+   "name": "answer 6",
+   "tx": "0xff4bfa08fa64467f603f4bea3db23a6f2127bbd2b65cd2678767a8b19aa268ed",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5875
+  },
+  {
+   "name": "input request",
+   "tx": "0xd6b44466d4f73cc9798212555f98f5b773b958808d5a260c622d8186ad2d47d0",
+   "gas": 1337650,
+   "msEncrypt": 2081,
+   "msWait": 6665
+  },
+  {
+   "name": "answer 7",
+   "tx": "0x20c9b379bbe1fdf23cb66e6b783554a81aed47a61852f79cb23f1eb381869ac0",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 6267
+  },
+  {
+   "name": "input request",
+   "tx": "0x096c32f50a708e84d34d2cfa4d002fc93fe050dda3a6c02a02a917eda5644e24",
+   "gas": 1338700,
+   "msEncrypt": 2113,
+   "msWait": 6805
+  },
+  {
+   "name": "answer 8",
+   "tx": "0x8ef9c440cbfb9e8401244038e0d69b8fccf9be1a572e9c3ed14f5ceabfc4f447",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5668
+  },
+  {
+   "name": "input request",
+   "tx": "0xdd0d6a76026339c913e7af73288990090139bce3b48b57c519b38431ae2bd9cc",
+   "gas": 1337770,
+   "msEncrypt": 1963,
+   "msWait": 6500
+  },
+  {
+   "name": "answer 9",
+   "tx": "0x4e6c6590971c54646348bb4ef1e3b64e16ef150acad1a299567aecfd29082bd2",
+   "gas": 1318731,
+   "gasCost": "0.0001318731",
+   "ms": 5935
+  },
+  {
+   "name": "input request",
+   "tx": "0x5fb5c4cfe55b020fa401ebf3efe168c5f2493ba74b72451fac46c23df40ae7e4",
+   "gas": 1338040,
+   "msEncrypt": 2072,
+   "msWait": 6473
+  },
+  {
+   "name": "answer 10",
+   "tx": "0xac9c5a3ddcf2971af3bf8b791682b3b60884b6cf4f83229d053fc1523f8946f7",
+   "gas": 1318731,
+   "gasCost": "0.0001318731",
+   "ms": 6079
+  },
+  {
+   "name": "input request",
+   "tx": "0xdf42c718471e9df609d7c62e4db5a6969687c833c408dac7116be477367e0926",
+   "gas": 1338370,
+   "msEncrypt": 2101,
+   "msWait": 6844
+  },
+  {
+   "name": "answer 11",
+   "tx": "0x058718df6fd15e9f614e273f14269e01947e80db722d2af58c8f50d4279ae28b",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5632
+  },
+  {
+   "name": "input request",
+   "tx": "0x9ea4d7f83cf64fb3f366b226a3963822bd4285b8f96f0e8b3adff6bb48bb7117",
+   "gas": 1338040,
+   "msEncrypt": 2143,
+   "msWait": 6315
+  },
+  {
+   "name": "answer 12",
+   "tx": "0x8db56fbda426706d1ec8cb8864096b5cedcff11c5d92e37f93760570061ea47a",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5961
+  },
+  {
+   "name": "input request",
+   "tx": "0x185b14175f2b386648e36b2803724faa8046f1ddd40d1e4c65a903fa69550bb9",
+   "gas": 1337890,
+   "msEncrypt": 2114,
+   "msWait": 6510
+  },
+  {
+   "name": "answer 13",
+   "tx": "0x73c9ad228a47de9bc5bf2b0fcd23992c88a5b8d263285290c6654cec962bc831",
+   "gas": 1318743,
+   "gasCost": "0.0001318743",
+   "ms": 5931
+  },
+  {
+   "name": "input request",
+   "tx": "0x5fe617d7e48977124cdb90bbc49dd22a233b47aefa638543dab3b490862c523d",
+   "gas": 1338220,
+   "msEncrypt": 2050,
+   "msWait": 6354
+  },
+  {
+   "name": "answer 14",
+   "tx": "0x6a98f41072874e86e98371b7cf9439b439a2a452c1589e7ee04ba7ff0e3b4751",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5811
+  },
+  {
+   "name": "input request",
+   "tx": "0x63d75193ea8e15d9531b036a91dc91aa411cc462c6dcaa1968dcc28aa87ba657",
+   "gas": 1337950,
+   "msEncrypt": 2062,
+   "msWait": 6618
+  },
+  {
+   "name": "answer 15",
+   "tx": "0xad229437348271e38cead97152e481e9386d77c068d5fd169b7589c4f7fce55c",
+   "gas": 1318731,
+   "gasCost": "0.0001318731",
+   "ms": 5823
+  },
+  {
+   "name": "input request",
+   "tx": "0x4cbdb93598c21cb855894f9752ba6ec049d2154b3b31687c1326908c9af698df",
+   "gas": 1338310,
+   "msEncrypt": 2069,
+   "msWait": 6487
+  },
+  {
+   "name": "answer 16",
+   "tx": "0x95cb22d3dfe8366b08a2a58f64a1ecfd90b7920ef375542c962d7ec2d7007298",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5811
+  },
+  {
+   "name": "input request",
+   "tx": "0x6f5990d2f524606d2e70e5a152e5e62bc595a223ecf6599f86575417beb2b413",
+   "gas": 1338460,
+   "msEncrypt": 2105,
+   "msWait": 6576
+  },
+  {
+   "name": "answer 17",
+   "tx": "0xd7f4a15c8f4f3441a2caa206e03c0f722242b8777ba32c7c1d349bbb560b2c61",
+   "gas": 1318731,
+   "gasCost": "0.0001318731",
+   "ms": 5901
+  },
+  {
+   "name": "input request",
+   "tx": "0x6253043e355052e8550c8a48667009a717911a401e4402de2bf95dc9a4164295",
+   "gas": 1338220,
+   "msEncrypt": 2125,
+   "msWait": 6496
+  },
+  {
+   "name": "answer 18",
+   "tx": "0xe38e6d0672d96ee1997856e0e1b8426891c8954c604245e4ae7f6095eceb0aee",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5642
+  },
+  {
+   "name": "input request",
+   "tx": "0x829ff92faa2a461b72a44ea9d2f3633b8383ed539746faa87ad8bd4cd4012fd3",
+   "gas": 1338400,
+   "msEncrypt": 2150,
+   "msWait": 6342
+  },
+  {
+   "name": "answer 19",
+   "tx": "0xb83fed34c4a74e8c99017444755502d202d12c8a5082e1242d787bce716e9bc5",
+   "gas": 1318731,
+   "gasCost": "0.0001318731",
+   "ms": 5882
+  },
+  {
+   "name": "input request",
+   "tx": "0xe80a06fe58043ca934dbbd585a2629127e79181569e391377c1a1322d5fed7d4",
+   "gas": 1338070,
+   "msEncrypt": 2104,
+   "msWait": 6662
+  },
+  {
+   "name": "answer 20",
+   "tx": "0xcd0c4313117cb4e7e2d38f44d25a5298f182fa7edf6f2e58655aa3d4e80ec4d2",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5865
+  },
+  {
+   "name": "input request",
+   "tx": "0xb6e8f52a1efeecec7b6e71a7d2fcbde72b85bcd7819bd68941ece475de77e2c8",
+   "gas": 1338370,
+   "msEncrypt": 2335,
+   "msWait": 6552
+  },
+  {
+   "name": "answer 21",
+   "tx": "0xf4759eb9c9d6e4300c6300876ee3157e8a0557e7403f67bc6788ecdef1a9643a",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5866
+  },
+  {
+   "name": "input request",
+   "tx": "0x45b855ba2e9bcdeb47a7f36e6e73f2ca83053cee0fb9562a213e78192248ae5e",
+   "gas": 1337590,
+   "msEncrypt": 2079,
+   "msWait": 6504
+  },
+  {
+   "name": "answer 22",
+   "tx": "0x34634fdac0d80c1706598a85c77547271a796c81b77c7e5bee961fb17a855c44",
+   "gas": 1318743,
+   "gasCost": "0.0001318743",
+   "ms": 5953
+  },
+  {
+   "name": "input request",
+   "tx": "0x4da583fa1fceda1e68ce8740ebd6ce261ededa0bef6c36edec1f88cdc521be48",
+   "gas": 1337680,
+   "msEncrypt": 2028,
+   "msWait": 6425
+  },
+  {
+   "name": "answer 23",
+   "tx": "0x2b034324040391461363a0d2a04f0149261a0378a582926a1da758ea437b5e0a",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5914
+  },
+  {
+   "name": "input request",
+   "tx": "0x5557911b08fe9b73b9a0c6f7a0341093dc0ebbfec7fdb22907a98590c3199bc0",
+   "gas": 1338640,
+   "msEncrypt": 2122,
+   "msWait": 6485
+  },
+  {
+   "name": "answer 24",
+   "tx": "0xb4acbd63c019e9a89bb0bb72dc41f40a24bad70f81a4961c345fb5332b44de99",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5945
+  },
+  {
+   "name": "input request",
+   "tx": "0x03c3f9c5e3fdb0ee51195444a214160fced0280bb71c9dea38d9f657f0823241",
+   "gas": 1338370,
+   "msEncrypt": 2417,
+   "msWait": 6596
+  },
+  {
+   "name": "answer 25",
+   "tx": "0xdba1add4a82bdbeb52dacf87b2186421e8e0668bf41f3a85882ff4e77651f30e",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5982
+  },
+  {
+   "name": "input request",
+   "tx": "0x93665a4f9542d9fe2658fc701dce4246b5656d4b3be9a915a8735cb471f34040",
+   "gas": 1337830,
+   "msEncrypt": 2305,
+   "msWait": 6486
+  },
+  {
+   "name": "answer 26",
+   "tx": "0x788da40ea572462820e106d4bcdb132e7e863ea7ca5ee1f1d3dce07042bda4a9",
+   "gas": 1318731,
+   "gasCost": "0.0001318731",
+   "ms": 5863
+  },
+  {
+   "name": "input request",
+   "tx": "0xf55da3189f068f2a69562b800b42de23e52991333d09a1138843f45dcb3852af",
+   "gas": 1337680,
+   "msEncrypt": 2059,
+   "msWait": 6691
+  },
+  {
+   "name": "answer 27",
+   "tx": "0x558fcbc1fecf090bf3d58918d3f314195bfe825e3ac3aa9156fb79493bf8eb09",
+   "gas": 1318755,
+   "gasCost": "0.0001318755",
+   "ms": 5828
+  },
+  {
+   "name": "input request",
+   "tx": "0xfa0ecca7b140ad85738ec1214d5c4e5b3f5e09aab4e5f4eb78fb54d7e0133362",
+   "gas": 1338520,
+   "msEncrypt": 2042,
+   "msWait": 6475
+  },
+  {
+   "name": "answer 28",
+   "tx": "0xcc02f4f39a943add40d3123717a0afdadc33d2cd5b564d64b352a840220559be",
+   "gas": 1318719,
+   "gasCost": "0.0001318719",
+   "ms": 6172
+  },
+  {
+   "name": "input request",
+   "tx": "0x047a974b643f849c7300f12052ed656f643b82340de04686ac392185becb6817",
+   "gas": 1338190,
+   "msEncrypt": 2006,
+   "msWait": 6423
+  },
+  {
+   "name": "answer 29",
+   "tx": "0xe58b84c2916f12cbe61e5b229af1e29749c4293ba9a118d84f27649e7830d66f",
+   "gas": 1318731,
+   "gasCost": "0.0001318731",
+   "ms": 5893
+  },
+  {
+   "name": "close: find level",
+   "tx": "0x259ec4f2b97fd3d35f9ccf8f1b9333e2d284b1b54801bf623c2c321475ceffd5",
+   "gas": 737630,
+   "gasCost": "0.000073763",
+   "ms": 5942
+  },
+  {
+   "name": "forged level",
+   "refused": "0x6475522d000000000000000000000000c7288d8c3fe68c2f6354b96c0860a560637a0bc5"
+  },
+  {
+   "name": "only one signature",
+   "refused": "0xf1e86aa600000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000002"
+  },
+  {
+   "name": "open level on chain",
+   "tx": "0xea76690627c080cb30fe653b579b0fa4c023a7e6d2373bb05473b281598e3784",
+   "gas": 4308925,
+   "gasCost": "0.0004308925",
+   "ms": 5733
+  },
+  {
+   "name": "forged member list",
+   "refused": "0x6475522d00000000000000000000000026bd1ce74339042eb5292667275de2f30096df74"
+  },
+  {
+   "name": "open members on chain",
+   "tx": "0x9fd115b0918fb1b92e15aac5b48ece544cd22669c0f7628c1983e3b3411e179f",
+   "gas": 288294,
+   "gasCost": "0.0000288294",
+   "ms": 5918
+  }
+ ],
+ "contract": "0xE9a610Fdb21C5AAbD38E2E3e74E015F860E28b94",
+ "lastFee": "0.000738",
+ "expected": 8,
+ "levelHandle": "0x6358505ae90ce76384a9fff7b0ad4970bd64b4330000000008fc7362080f0121",
+ "levelOpen": {
+  "result": "0x0000000000000000000000000000000000000000000000000000000000000008",
+  "proof": "0x0216827d428da858eb0e885cd351fc073e0e91c4e81b25f242aa7b9b813f18aa001e1b86dae2812777bd925c802fddcb6ae5ee655fa5550154da2a20c1fe7bc8371c8d16d3e4c823256ba7f776e43fd717ec61ecde98bb462705cec215043e30e85f01ba3cd3f87338a4095cf01aa4baab181913c1ce5783b0f08b8b1072fd2a779c1c00",
+  "sigs": [
+   "0x16827d428da858eb0e885cd351fc073e0e91c4e81b25f242aa7b9b813f18aa001e1b86dae2812777bd925c802fddcb6ae5ee655fa5550154da2a20c1fe7bc8371c",
+   "0x8d16d3e4c823256ba7f776e43fd717ec61ecde98bb462705cec215043e30e85f01ba3cd3f87338a4095cf01aa4baab181913c1ce5783b0f08b8b1072fd2a779c1c"
+  ],
+  "extra": "0x00",
+  "tx": "0x3b80e202dff290c9bae2f691bf29183a1f3807654d1078bc46bdf7a5ed0e44ac",
+  "gas": 124049,
+  "tReady": 222,
+  "tTotal": 6323
+ },
+ "level": 8,
+ "membersOpen": {
+  "result": "0x000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "proof": "0x028bfd65ed5468c380496fd28891c39eded1ba972ce205517a6bdd051078db67db53371aa9164bf7bb589b2d1ee97a8711659a5265aad8aecf0f6da8d015ee6d641c6d3a6c9b78d53da0b1d8ccb61164254dd64cf457547194c7015f0a7316489e452a84baf922bf6590e4de35579588f475c822274536a8e798bf421246903e35011c00",
+  "sigs": [
+   "0x8bfd65ed5468c380496fd28891c39eded1ba972ce205517a6bdd051078db67db53371aa9164bf7bb589b2d1ee97a8711659a5265aad8aecf0f6da8d015ee6d641c",
+   "0x6d3a6c9b78d53da0b1d8ccb61164254dd64cf457547194c7015f0a7316489e452a84baf922bf6590e4de35579588f475c822274536a8e798bf421246903e35011c"
+  ],
+  "extra": "0x00",
+  "tx": "0x8dbaa1b81d8c98a8edc1d266c37ca574402fa94991b4e5fba0172b25b412de94",
+  "gas": 1331601,
+  "tReady": 188,
+  "tTotal": 9664
+ },
+ "members": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  false,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  false,
+  false
+ ],
+ "membersOk": true,
+ "pass": true,
+ "phase": 3,
+ "spent": "0.0330615944"
+}

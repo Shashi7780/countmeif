@@ -1,0 +1,123 @@
+Multiple frameworks detected: solc, Solc-json. Using solc (highest priority). Use --compile-force-framework to override.
+INFO:Detectors:
+Detector: uninitialized-local
+Circle.openLevel(uint256,bytes,bytes).listed (src/Circle.sol#207) is a local variable never initialized
+Circle.openMembers(uint256,bytes,bytes).size (src/Circle.sol#231) is a local variable never initialized
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#uninitialized-local-variables
+INFO:Detectors:
+Detector: calls-loop
+HiddenNumbers._atMost(bytes32,uint8) (src/HiddenNumbers.sol#82-84) has external calls inside a loop: EXECUTOR.fheLe(a,bytes32(uint256(value)),RIGHT_IS_PLAIN) (src/HiddenNumbers.sol#83)
+	Calls stack containing the loop:
+		Circle.answer(uint256,bytes32,bytes)
+HiddenNumbers._asNumber(bytes32) (src/HiddenNumbers.sol#90-92) has external calls inside a loop: EXECUTOR.fheCast(yesNo,UINT8) (src/HiddenNumbers.sol#91)
+	Calls stack containing the loop:
+		Circle.answer(uint256,bytes32,bytes)
+HiddenNumbers._plain(uint8) (src/HiddenNumbers.sol#70-72) has external calls inside a loop: EXECUTOR.trivialEncrypt(value,UINT8) (src/HiddenNumbers.sol#71)
+	Calls stack containing the loop:
+		Circle.answer(uint256,bytes32,bytes)
+HiddenNumbers._sub(bytes32,bytes32) (src/HiddenNumbers.sol#78-80) has external calls inside a loop: EXECUTOR.fheSub(a,b,BOTH_HIDDEN) (src/HiddenNumbers.sol#79)
+	Calls stack containing the loop:
+		Circle.answer(uint256,bytes32,bytes)
+HiddenNumbers._add(bytes32,bytes32) (src/HiddenNumbers.sol#74-76) has external calls inside a loop: EXECUTOR.fheAdd(a,b,BOTH_HIDDEN) (src/HiddenNumbers.sol#75)
+	Calls stack containing the loop:
+		Circle.answer(uint256,bytes32,bytes)
+HiddenNumbers._keep(bytes32) (src/HiddenNumbers.sol#99-101) has external calls inside a loop: ACCESS.accessPolicy(handle,address(this),FOR_GOOD) (src/HiddenNumbers.sol#100)
+	Calls stack containing the loop:
+		Circle.answer(uint256,bytes32,bytes)
+HiddenNumbers._atLeast(bytes32,uint8) (src/HiddenNumbers.sol#86-88) has external calls inside a loop: EXECUTOR.fheGe(a,bytes32(uint256(value)),RIGHT_IS_PLAIN) (src/HiddenNumbers.sol#87)
+	Calls stack containing the loop:
+		Circle.count(uint256)
+HiddenNumbers._select(bytes32,bytes32,bytes32) (src/HiddenNumbers.sol#94-96) has external calls inside a loop: EXECUTOR.fheIfThenElse(condition,a,b) (src/HiddenNumbers.sol#95)
+	Calls stack containing the loop:
+		Circle.count(uint256)
+HiddenNumbers._atMost(bytes32,uint8) (src/HiddenNumbers.sol#82-84) has external calls inside a loop: EXECUTOR.fheLe(a,bytes32(uint256(value)),RIGHT_IS_PLAIN) (src/HiddenNumbers.sol#83)
+	Calls stack containing the loop:
+		Circle.openLevel(uint256,bytes,bytes)
+HiddenNumbers._keep(bytes32) (src/HiddenNumbers.sol#99-101) has external calls inside a loop: ACCESS.accessPolicy(handle,address(this),FOR_GOOD) (src/HiddenNumbers.sol#100)
+	Calls stack containing the loop:
+		Circle.openLevel(uint256,bytes,bytes)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation/#calls-inside-a-loop
+INFO:Detectors:
+Detector: reentrancy-events
+Reentrancy in Circle.answer(uint256,bytes32,bytes) (src/Circle.sol#137-169):
+	External calls:
+	- _payPrimus() (src/Circle.sol#145)
+		- EXECUTOR.chargeFee{value: msg.value}(msg.sender) (src/HiddenNumbers.sol#63)
+	- value = _input(input,inputProof) (src/Circle.sol#146)
+		- EXECUTOR.verifyAttestation(input,msg.sender,proof,UINT8) (src/HiddenNumbers.sol#67)
+	- mark = _asNumber(_atMost(value,c.numbers[i])) (src/Circle.sol#148)
+		- EXECUTOR.fheLe(a,bytes32(uint256(value)),RIGHT_IS_PLAIN) (src/HiddenNumbers.sol#83)
+		- EXECUTOR.fheCast(yesNo,UINT8) (src/HiddenNumbers.sol#91)
+	- total = _sub(total,c.marks[seat][i]) (src/Circle.sol#152)
+		- EXECUTOR.fheSub(a,b,BOTH_HIDDEN) (src/HiddenNumbers.sol#79)
+	- total = _add(total,mark) (src/Circle.sol#153)
+		- EXECUTOR.fheAdd(a,b,BOTH_HIDDEN) (src/HiddenNumbers.sol#75)
+	- _keep(mark) (src/Circle.sol#154)
+		- ACCESS.accessPolicy(handle,address(this),FOR_GOOD) (src/HiddenNumbers.sol#100)
+	- _keep(total) (src/Circle.sol#155)
+		- ACCESS.accessPolicy(handle,address(this),FOR_GOOD) (src/HiddenNumbers.sol#100)
+	- _keep(value) (src/Circle.sol#161)
+		- ACCESS.accessPolicy(handle,address(this),FOR_GOOD) (src/HiddenNumbers.sol#100)
+	- _showTo(value,msg.sender) (src/Circle.sol#162)
+		- ACCESS.accessPolicy(handle,wallet,FOR_GOOD) (src/HiddenNumbers.sol#105)
+	- total = _plain(0) (src/Circle.sol#151)
+		- EXECUTOR.trivialEncrypt(value,UINT8) (src/HiddenNumbers.sol#71)
+	External calls sending eth:
+	- _payPrimus() (src/Circle.sol#145)
+		- EXECUTOR.chargeFee{value: msg.value}(msg.sender) (src/HiddenNumbers.sol#63)
+	Event emitted after the call(s):
+	- Answered(id,c.seats[seat].account) (src/Circle.sol#168)
+Reentrancy in Circle.count(uint256) (src/Circle.sol#175-194):
+	External calls:
+	- _payPrimus() (src/Circle.sol#182)
+		- EXECUTOR.chargeFee{value: msg.value}(msg.sender) (src/HiddenNumbers.sol#63)
+	- level = _plain(0) (src/Circle.sol#183)
+		- EXECUTOR.trivialEncrypt(value,UINT8) (src/HiddenNumbers.sol#71)
+	- level = _select(_atLeast(c.counts[i],n),_plain(n),level) (src/Circle.sol#186)
+		- EXECUTOR.trivialEncrypt(value,UINT8) (src/HiddenNumbers.sol#71)
+		- EXECUTOR.fheIfThenElse(condition,a,b) (src/HiddenNumbers.sol#95)
+		- EXECUTOR.fheGe(a,bytes32(uint256(value)),RIGHT_IS_PLAIN) (src/HiddenNumbers.sol#87)
+	- _keep(level) (src/Circle.sol#188)
+		- ACCESS.accessPolicy(handle,address(this),FOR_GOOD) (src/HiddenNumbers.sol#100)
+	- _openToAll(one) (src/Circle.sol#192)
+		- ACCESS.allowForDecryption(handles) (src/HiddenNumbers.sol#110)
+	External calls sending eth:
+	- _payPrimus() (src/Circle.sol#182)
+		- EXECUTOR.chargeFee{value: msg.value}(msg.sender) (src/HiddenNumbers.sol#63)
+	Event emitted after the call(s):
+	- Counted(id,level) (src/Circle.sol#193)
+Reentrancy in Circle.openLevel(uint256,bytes,bytes) (src/Circle.sol#198-222):
+	External calls:
+	- _checkOpened(one,result,proof) (src/Circle.sol#203)
+		- ! DECRYPTION.verifyPublicDecryptionEIP712KMSSignature(handles,result,proof) (src/HiddenNumbers.sol#114)
+	Event emitted after the call(s):
+	- NotEnoughThisTime(id) (src/Circle.sol#313)
+		- _finishEmpty(id,c) (src/Circle.sol#206)
+Reentrancy in Circle.openMembers(uint256,bytes,bytes) (src/Circle.sol#225-243):
+	External calls:
+	- _checkOpened(c.memberHandles,result,proof) (src/Circle.sol#228)
+		- ! DECRYPTION.verifyPublicDecryptionEIP712KMSSignature(handles,result,proof) (src/HiddenNumbers.sol#114)
+	Event emitted after the call(s):
+	- GroupFormed(id,c.level,size) (src/Circle.sol#242)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#reentrancy-vulnerabilities-4
+INFO:Detectors:
+Detector: timestamp
+AccountProofs._link(uint256,address,AccountProofs.GistProof) (src/AccountProofs.sol#53-65) uses timestamp for comparisons
+	Dangerous comparisons:
+	- madeAt > block.timestamp + MAX_CLOCK_LEAD (src/AccountProofs.sol#57)
+	- madeAt + MAX_PROOF_AGE < block.timestamp (src/AccountProofs.sol#58)
+Circle.create(string,uint256[],uint8[],uint64) (src/Circle.sol#96-123) uses timestamp for comparisons
+	Dangerous comparisons:
+	- deadline <= block.timestamp || deadline > block.timestamp + MAX_DURATION (src/Circle.sol#103)
+Circle.count(uint256) (src/Circle.sol#175-194) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp < c.deadline (src/Circle.sol#177)
+Circle._beforeDeadline(uint256) (src/Circle.sol#321-324) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp >= c.deadline (src/Circle.sol#323)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: naming-convention
+Variable AccountProofs.PRIMUS_SIGNER (src/AccountProofs.sol#25) is not in mixedCase
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#conformance-to-solidity-naming-conventions
+INFO:Slither:src/Circle.sol analyzed (6 contracts with 102 detectors), 21 result(s) found
