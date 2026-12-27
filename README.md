@@ -36,7 +36,7 @@ Anyone can check a result in their own browser, without a wallet. More in [ARCHI
 | Two finished **test circles**, 10 and 3 made-up people | Real encryption, counting and opening by Primus. The account proofs are stand-ins signed by our own key. [A group formed](https://countmeif.vercel.app/c/test-formed), [not enough](https://countmeif.vercel.app/c/test-not-enough). They use the ids 1 to 10 as placeholders and say nothing about the GitHub accounts with those numbers |
 | Real GitHub proof from Primus | Accepted by an early test contract. **Not yet used on the final contract** |
 | Circle with real people | **Not done yet** |
-| Answering and counting right now | **Stopped.** Primus has not answered our encrypted answers on this test network since 26 December 2026, 20:34 UTC (last tried 22:52 UTC). The site warns people if a recent request got no answer |
+| Answering and counting right now | **Stopped.** Primus has not answered our encrypted answers on this test network since 26 December 2026, 20:34 UTC (last tried 27 December, 09:54 UTC). The site warns people if a recent request got no answer |
 
 Every claim has a transaction or a test in [EVIDENCE](docs/EVIDENCE.md).
 
